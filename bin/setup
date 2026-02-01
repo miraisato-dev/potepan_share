@@ -2,7 +2,7 @@
 require "fileutils"
 
 APP_ROOT = File.expand_path("..", __dir__)
-APP_NAME = "potepan-schedule-2"
+APP_NAME = "potepan-share"
 
 def system!(*args)
   system(*args, exception: true)
