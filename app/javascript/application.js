@@ -1,3 +1,3 @@
-// Configure your import map in config/importmap.rb. Read more: https://github.com/rails/importmap-rails
 import "@hotwired/turbo-rails"
-import "controllers"
+/* import "@rails/ujs" // これで link_to の method: :delete が動く*/
+import "./controllers"
